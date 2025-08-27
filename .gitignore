@@ -1,0 +1,10 @@
+# output files
+*.out
+*.o
+
+# system files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
